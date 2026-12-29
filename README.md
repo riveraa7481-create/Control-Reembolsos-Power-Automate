@@ -73,9 +73,10 @@ La empresa no tiene control sobre los reembolsos. Se necesita sumar los gastos d
 | Sin gastos | No hay gastos pendientes | Termina sin enviar correos de gastos |
 | Falla | Se provoca un error | Aviso por correo y ejecución fallida |
 
-## 🎯 Conclusión
+🎯 Conclusión
 
 El flujo ordena el control de reembolsos de Distribuidora Andina: agrupa los gastos por persona y fecha, aprueba automáticamente los montos de hasta S/ 200 sin duplicados y envía al jefe los demás. Además, registra cada decisión en SharePoint, avisa por correo y contempla el manejo de errores.
+
 Como mejoras pendientes quedan detectar duplicados entre fechas distintas, procesar las aprobaciones en paralelo y evitar que un gasto sin respuesta se envíe dos veces.
 ---
 
