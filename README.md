@@ -90,9 +90,9 @@ La empresa no tiene control sobre los reembolsos. Se necesita sumar los gastos d
 
 ## 🎯 Conclusión
 
-El flujo ordena el control de reembolsos de Distribuidora Andina: agrupa los gastos por persona y fecha, aprueba automáticamente los montos de hasta S/ 200 sin duplicados y envía al jefe los demás. Además, registra cada decisión en SharePoint, avisa por correo y contempla el manejo de errores.
+Con este proyecto aprendí a convertir un control que dependía de revisiones manuales en un flujo automatizado. Logré agrupar los gastos por persona y fecha, aplicar las reglas de la empresa, enviar al jefe solo los casos que necesitan su decisión y dejar cada resultado registrado en SharePoint.
 
-Como mejoras pendientes quedan detectar duplicados entre fechas distintas, procesar las aprobaciones en paralelo y evitar que un gasto sin respuesta se envíe dos veces.
+Además, entendí que un buen flujo debe estar preparado para lo inesperado, como una factura repetida, un error en la ejecución o una respuesta que no llega.
 
 ---
 
