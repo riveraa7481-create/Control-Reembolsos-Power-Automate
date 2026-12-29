@@ -20,13 +20,10 @@ La empresa no tiene control sobre los reembolsos. Se necesita sumar los gastos d
 - **GitHub:** almacenamiento y documentación del proyecto.
 
 ## ⚙️ Desarrollo del flujo
-
-<details>
-<summary><b>🔄 Ver el flujo completo</b></summary>
 <p align="center">
   <img src="capturas/flujo-completo.png" width="70%" alt="Flujo completo en Power Automate">
 </p>
-</details>
+
 
 ### 1. 📥 Lectura
 - Se ejecuta de forma programada todos los días a las 5 p. m.
