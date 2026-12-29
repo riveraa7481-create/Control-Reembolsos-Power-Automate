@@ -60,11 +60,24 @@ La empresa no tiene control sobre los reembolsos. Se necesita sumar los gastos d
 - Los duplicados solo se detectan entre gastos pendientes de la misma persona y fecha.
 - Las aprobaciones se procesan una por una.
 - Un gasto sin respuesta del jefe sigue `Pendiente` y podría volver a enviarse.
+  
+## 📈 Resultados esperados
+
+| Caso | Datos | Resultado esperado |
+|---|---|---|
+| Pequeño | E001: S/ 80 | Aprobación automática |
+| Acumulado | E002: S/ 200 + S/ 150 | Una sola aprobación por S/ 350 |
+| Rechazado | E003: S/ 500, el jefe rechaza | Estado Rechazado y correo con su comentario |
+| Duplicado | E004: factura F001-245 dos veces, S/ 40 cada una | Aprobación del jefe con advertencia |
+| En el límite | E005: S/ 120 + S/ 80 | Aprobación automática |
+| Sin gastos | No hay gastos pendientes | Termina sin enviar correos de gastos |
+| Falla | Se provoca un error | Aviso por correo y ejecución fallida |
 
 ## 🎯 Conclusión
 
-Este proyecto aplica flujos programados, agrupación de datos, aprobaciones y manejo de errores para ordenar el proceso de reembolsos.
+El flujo ordena el control de reembolsos de Distribuidora Andina: agrupa los gastos por persona y fecha, aprueba automáticamente los montos de hasta S/ 200 sin duplicados y envía al jefe los demás. Además, registra cada decisión en SharePoint, avisa por correo y contempla el manejo de errores.
 
+Como mejoras pendientes quedan detectar duplicados entre fechas distintas, procesar las aprobaciones en paralelo y evitar que un gasto sin respuesta se envíe dos veces.
 ---
 
 <p align="center">
