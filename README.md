@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="Banner/banner.svg" width="100%" alt="Control de Reembolsos">
+  <img src="Banner/banner.png" width="100%" alt="Control de Reembolsos">
 </p>
 
 <h1 align="center">Trabajo Integrador – Control de Reembolsos con Power Automate</h1>
