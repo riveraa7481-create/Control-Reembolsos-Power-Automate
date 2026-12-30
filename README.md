@@ -18,6 +18,23 @@ La empresa no tiene control sobre los reembolsos. Se necesita sumar los gastos d
 - **Aprobaciones:** decisión del jefe.
 - **Office 365 Outlook:** envío de avisos por correo.
 - **GitHub:** almacenamiento y documentación del proyecto.
+  
+## 🔀 Flujograma
+
+```mermaid
+flowchart TD
+    A(["⏰ Todos los días a las 5 p. m."]) --> B["📥 1. Obtener gastos Pendientes<br>de SharePoint"]
+    B --> C["🧮 2. Agrupar por usuario y fecha"]
+    C --> D["Sumar montos y revisar<br>facturas repetidas en cada grupo"]
+    D --> E{"✅ 3. ¿Suma mayor a S/ 200<br>o posible duplicado?"}
+    E -- Sí --> G["Solicitar aprobación al jefe"]
+    G --> H{"¿El jefe aprueba?"}
+    E -- No --> I["📧 4. Estado Aprobado y aviso<br>al colaborador y Administración"]
+    H -- Sí --> I
+    H -- No --> J["📧 4. Estado Rechazado y aviso<br>al colaborador con el comentario"]
+    I ~~~ K["🛡️ 5. Si algo falla en cualquier paso:<br>enviar aviso y marcar la ejecución como fallida"]
+    J ~~~ K
+```
 
 ## ⚙️ Desarrollo del flujo
 <p align="center">
